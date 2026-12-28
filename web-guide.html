@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Web体験版の使い方 — Koto Markdown"><title>Web体験版の使い方 | Koto Markdown</title><link rel="icon" type="image/png" href="assets/koto.png"><link rel="stylesheet" href="assets/site.css"><meta name="referrer" content="no-referrer"></head>
+<body><a class="skip" href="#main">本文へ移動</a><header><nav class="wrap" aria-label="メインメニュー"><a class="brand" href="index.html"><img src="assets/koto.png" width="34" height="34" alt="">Koto Markdown</a><div class="navlinks"><a href="index.html">ホーム</a><a href="guide.html">使い方</a><a href="shortcuts.html">キー一覧</a><a href="changelog.html">更新履歴</a><a href="web-guide.html" aria-current="page">Web体験版</a><a href="support.html">サポート</a></div></nav></header>
+<main id="main" class="wrap doc">
+<h1>Web体験版の使い方</h1>
+<p class="sub">Koto Markdown Web Ver.1.0.0 · 無料・登録不要</p>
+<p>Koto Markdownの操作感を、インストールせずに体験できます。Markdown文書の作成・読み込み・保存にも利用できます。日常的な編集にはWindows正式版もご検討ください。</p>
+<div class="btns"><a class="btn" href="app/">ブラウザで試す</a><a class="btn secondary" href="https://apps.microsoft.com/detail/9p5ctg3ldfw7?hl=ja-JP&amp;gl=JP">Windows版を入手</a></div>
+<div class="toc"><a href="#start">はじめての操作</a><a href="#keys">キーバインド</a><a href="#files">ファイル保存・出力</a><a href="#privacy">プライバシー</a><a href="#limits">対応環境</a></div>
+<h2 id="start">1. はじめての操作</h2>
+<ol><li>「ブラウザで試す」を押すと、原文とプレビューが表示されます。</li><li>上部の「操作体験」から「操作体験を開く」を選びます。見出しの折りたたみ、右クリックの書式メニュー、文字数表示等を試せます。</li><li>「キー確認を開始」を選ぶと、エディタが受け付けたショートカットとコマンドが一時表示されます。通常の入力文字は表示・記録しません。</li><li>サンプルを元に戻すときは「操作体験」から「サンプルを初期状態に戻す」を選びます。編集済みの場合は確認が表示され、他の文書には影響しません。</li></ol>
+<p class="sub">Markdown記法については <a href="guide.html#section-1">記法ガイド</a>、すべてのキー割り当てについてはアプリ内の「キー一覧」または「はじめに.md」をご覧ください。</p>
+<h2 id="keys">2. キーバインドとEmacs優先モード</h2>
+<p>通常表示でブラウザがショートカットを先取りする場合は、上部の「Emacs優先（全画面）」を押してください。対応ブラウザでは全画面表示に移行し、Keyboard Lock APIを利用してWindows版に近い操作を目指します。「キー捕捉を開始」と表示された場合は、そのボタンをもう一度押します。</p>
+<p>Escの長押し（約2秒）または「通常表示へ戻る」で全画面表示とキー捕捉を解除できます。キー捕捉に失敗する場合は通常表示に戻り、下記の代替キーを使用できます。すべてのキーを取得できる保証はありません。</p>
+<div class="table-wrap" tabindex="0"><table><thead><tr><th>操作</th><th>Emacs優先モード（対応時）</th><th>通常表示の代替キー</th></tr></thead><tbody>
+<tr><td>文字入れ替え</td><td><code>Ctrl+T</code></td><td><code>Ctrl+X → T</code></td></tr>
+<tr><td>Undo</td><td><code>Ctrl+U</code></td><td><code>Ctrl+X → U</code></td></tr>
+<tr><td>空行挿入</td><td><code>Ctrl+O</code></td><td><code>Ctrl+X → Enter</code></td></tr>
+<tr><td>中央表示</td><td><code>Ctrl+L</code></td><td><code>Ctrl+X → R</code></td></tr>
+<tr><td>タブ移動</td><td><code>Ctrl+Tab</code></td><td><code>Ctrl+X → ← / →</code></td></tr>
+<tr><td>ファイルを開く</td><td><code>Ctrl+X → Ctrl+F</code></td><td><code>Ctrl+X → Shift+F</code></td></tr>
+<tr><td>ファイルを保存</td><td><code>Ctrl+X → Ctrl+S</code></td><td><code>Ctrl+X → Shift+S</code></td></tr>
+<tr><td>別名保存</td><td><code>Ctrl+X → Ctrl+W</code></td><td><code>Ctrl+X → Shift+W</code></td></tr>
+<tr><td>印刷・PDF・HTML</td><td><code>Ctrl+X → E</code></td><td><code>Ctrl+X → E</code></td></tr>
+</tbody></table></div>
+<p>Ctrl+Xを押した後はCtrlを離して次のキーを押し、第2キーにもCtrlが付く場合だけ再度押します。F2も補助起点として使用できます。Windows標準風プロファイルではF2を連続キーの起点にします。</p>
+<h2 id="files">3. ファイルの読み込み、保存・出力</h2><p>「開く」「フォルダ」「保存」「別名保存」でファイル操作を行います。ブラウザが対応し、必要な権限が許可されている場合は直接保存やフォルダ選択ができます。非対応の場合は通常のファイル選択・ダウンロード保存となります。ダウンロード完了はアプリ側から確認できないため、未保存表示は維持されます。保存したファイルを確認してから文書を閉じてください。</p>
+<p>「ファイル」→「出力（印刷・PDF・HTML）」または右クリックメニューから出力できます。PDF保存ではブラウザの印刷画面でPDFを出力先として選んでください。A4横2段組等の設定は印刷環境により異なる場合があります。</p>
+<h2 id="privacy">4. プライバシーと共有PCでの利用</h2><p>文書は端末内で処理され、アプリに文書をサーバーに送信する機能はありません。広告や独自のアクセス解析は実装していません。表示設定はブラウザ内に保存されますが、未保存原稿のローカル復元は初期状態ではオフです。共有PCではオフのまま利用し、作業を終える前に文書を保存してください。</p>
+<p>詳細は <a href="privacy.html">プライバシーポリシー</a> と <a href="terms.html">利用条件</a> をご確認ください。</p>
+<h2 id="limits">5. 対応環境・制約</h2><ul><li>PC版Chrome・Edgeを推奨します。OSやブラウザの動作・権限により制約があります。スマートフォン向けの専用レイアウトは対象外です。</li><li>Emacs優先モードは対応ブラウザの全画面表示が必要です。ファイルを開く・印刷する等の操作で全画面表示が解除されることがあります。</li><li>「操作体験」の対応状況はAPIの有無を表示するもので、各機能やすべてのキーの利用を保証するものではありません。</li><li>ファイル・フォルダの権限、タブ、Undo履歴はアプリが次回起動時に自動復元する対象ではありません。</li></ul>
+<p>不具合や要望は <a href="support.html">サポートページ</a> からご連絡ください。</p>
+<div class="btns"><a class="btn" href="app/">Web体験版を開く</a></div>
+</main>
+<footer><div class="wrap"><span>Koto Markdown · Hterai</span><div class="links"><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用条件</a><a href="support.html">お問い合わせ</a><a href="https://github.com/Hterai26/koto-markdown">GitHub</a></div></div></footer></body></html>
