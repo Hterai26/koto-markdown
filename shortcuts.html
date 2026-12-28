@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="キーバインド一覧 — Koto Markdown"><title>キーバインド一覧 | Koto Markdown</title><link rel="icon" type="image/png" href="assets/koto.png"><link rel="stylesheet" href="assets/site.css"><meta name="referrer" content="no-referrer"></head>
+<body><a class="skip" href="#main">本文へ移動</a><header><nav class="wrap" aria-label="メインメニュー"><a class="brand" href="index.html"><img src="assets/koto.png" width="34" height="34" alt="">Koto Markdown</a><div class="navlinks"><a href="index.html">ホーム</a><a href="guide.html">使い方</a><a href="shortcuts.html" aria-current="page">キー一覧</a><a href="changelog.html">更新履歴</a><a href="support.html">サポート</a></div></nav></header>
+<main id="main" class="wrap doc"><h1>キーボードショートカット集</h1><p class="sub">Windows版 Ver.1.0.0</p><div class="toc"><a href="#basic">基本キー</a><a href="#prefix">2ストロークキー</a><a href="#menus">Windows風メニュー</a><a href="#windows">Windows標準風</a></div><p>Emacs 実用型の標準割り当てです。Ctrl+X の後はCtrlを離して次のキーを押します。第2キーにCtrlが付く場合のみ再度押してください。</p>
+<h2 id="basic">基本キー</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>キー</th>
+<th>機能</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Ctrl+F</code></td>
+<td>1文字進む</td>
+</tr>
+<tr>
+<td><code>Ctrl+B</code></td>
+<td>1文字戻る</td>
+</tr>
+<tr>
+<td><code>Ctrl+N</code></td>
+<td>次の行へ</td>
+</tr>
+<tr>
+<td><code>Ctrl+P</code></td>
+<td>前の行へ</td>
+</tr>
+<tr>
+<td><code>Ctrl+A</code></td>
+<td>行頭へ</td>
+</tr>
+<tr>
+<td><code>Ctrl+E</code></td>
+<td>行末へ</td>
+</tr>
+<tr>
+<td><code>Alt+F</code></td>
+<td>次の単語へ</td>
+</tr>
+<tr>
+<td><code>Alt+B</code></td>
+<td>前の単語へ</td>
+</tr>
+<tr>
+<td><code>Alt+&lt;</code></td>
+<td>文書の先頭へ</td>
+</tr>
+<tr>
+<td><code>Alt+&gt;</code></td>
+<td>文書の末尾へ</td>
+</tr>
+<tr>
+<td><code>Ctrl+[</code> / <code>Ctrl+「</code> / <code>Ctrl+［</code></td>
+<td>文書の先頭へ（Koto独自割り当て）</td>
+</tr>
+<tr>
+<td><code>Ctrl+]</code> / <code>Ctrl+」</code> / <code>Ctrl+］</code></td>
+<td>文書の末尾へ（Koto独自割り当て）</td>
+</tr>
+<tr>
+<td><code>Ctrl+V</code></td>
+<td>1画面下へ</td>
+</tr>
+<tr>
+<td><code>Alt+V</code></td>
+<td>1画面上へ</td>
+</tr>
+<tr>
+<td><code>Ctrl+D</code></td>
+<td>次の文字を削除</td>
+</tr>
+<tr>
+<td><code>Ctrl+H</code></td>
+<td>直前の文字を削除</td>
+</tr>
+<tr>
+<td><code>Ctrl+K</code></td>
+<td>行末まで切り取り（行末では改行）</td>
+</tr>
+<tr>
+<td><code>Ctrl+O</code></td>
+<td>改行を挿入し、カーソル位置を維持</td>
+</tr>
+<tr>
+<td><code>Ctrl+Space</code></td>
+<td>マークを設定</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+Space</code></td>
+<td>マークを設定</td>
+</tr>
+<tr>
+<td><code>Ctrl+W</code></td>
+<td>範囲を切り取り</td>
+</tr>
+<tr>
+<td><code>Alt+W</code></td>
+<td>範囲をコピー</td>
+</tr>
+<tr>
+<td><code>Ctrl+Y</code></td>
+<td>ヤンク</td>
+</tr>
+<tr>
+<td><code>Alt+Y</code></td>
+<td>ヤンク履歴を切り替える</td>
+</tr>
+<tr>
+<td><code>Ctrl+T</code></td>
+<td>隣り合う文字を入れ替え</td>
+</tr>
+<tr>
+<td><code>Ctrl+U</code> / <code>Ctrl+う</code></td>
+<td>元に戻す（Koto独自割り当て）</td>
+</tr>
+<tr>
+<td><code>Ctrl+/</code></td>
+<td>元に戻す</td>
+</tr>
+<tr>
+<td><code>Ctrl+_</code></td>
+<td>元に戻す</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+/</code></td>
+<td>やり直す</td>
+</tr>
+<tr>
+<td><code>Ctrl+G</code></td>
+<td>キャンセル</td>
+</tr>
+<tr>
+<td><code>Ctrl+S</code></td>
+<td>順方向検索</td>
+</tr>
+<tr>
+<td><code>Ctrl+R</code></td>
+<td>逆方向検索</td>
+</tr>
+<tr>
+<td><code>Alt+%</code></td>
+<td>検索・置換</td>
+</tr>
+<tr>
+<td><code>Ctrl+X</code></td>
+<td>連続キー開始</td>
+</tr>
+<tr>
+<td><code>Ctrl+L</code></td>
+<td>原文・プレビューの対応箇所を中央に</td>
+</tr>
+<tr>
+<td><code>Ctrl+Tab</code></td>
+<td>次のタブ</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+Tab</code></td>
+<td>前のタブ</td>
+</tr>
+</tbody></table></div>
+<h2 id="prefix">2ストロークキー</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>キー</th>
+<th>機能</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Ctrl+X → Ctrl+F</code></td>
+<td>ファイルを開く</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → Ctrl+S</code></td>
+<td>保存</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → Ctrl+W</code></td>
+<td>名前を付けて保存</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → Ctrl+C</code></td>
+<td>終了</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → K</code></td>
+<td>タブを閉じる</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → B</code></td>
+<td>タブ選択</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → N</code></td>
+<td>新規文書</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → U</code> / <code>Ctrl+X → う</code></td>
+<td>元に戻す（Ctrl+U / Ctrl+う も可）</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → S</code></td>
+<td>複数ファイル保存</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → I</code></td>
+<td>ファイル内容挿入</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → D</code></td>
+<td>フォルダを開く</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → Ctrl+B</code></td>
+<td>文書一覧</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → ArrowLeft</code></td>
+<td>前のタブ</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → ArrowRight</code></td>
+<td>次のタブ</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → H</code></td>
+<td>全選択</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → Ctrl+X</code></td>
+<td>マーク位置交換</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → Ctrl+T</code></td>
+<td>行の入れ替え</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → Ctrl+O</code></td>
+<td>空白行整理</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → Tab</code></td>
+<td>インデント調整</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → =</code></td>
+<td>位置・文字情報</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → L</code></td>
+<td>行数表示</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → 0</code></td>
+<td>現在のペインを非表示</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → 1</code></td>
+<td>現在のペインのみ表示</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → 2</code></td>
+<td>上下分割</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → 3</code></td>
+<td>左右分割</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → O</code></td>
+<td>フォーカス移動</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → +</code></td>
+<td>均等分割</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → {</code></td>
+<td>現在のペインの横幅縮小</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → }</code></td>
+<td>現在のペインの横幅拡大</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → [</code> / <code>Ctrl+X → Ctrl+[</code></td>
+<td>文書の先頭へ（「・［にも対応）</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → ]</code> / <code>Ctrl+X → Ctrl+]</code></td>
+<td>文書の末尾へ（」・］にも対応）</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → F</code></td>
+<td>現在の見出しの折りたたみ切替</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → P</code></td>
+<td>共通出力画面（印刷ボタンにフォーカス）</td>
+</tr>
+<tr>
+<td><code>Ctrl+X → E</code></td>
+<td>共通出力画面（印刷・PDF・HTML）</td>
+</tr>
+</tbody></table></div>
+<h2 id="menus">Windows風メニュー</h2>
+<p>Altだけを押して離し、F（ファイル）、E（編集）、V（表示）、H（ヘルプ）を押します。Alt → F → A は別名保存、Alt → F → E は共通出力画面です。従来の Alt → F → P も印刷ボタンにフォーカスする互換キーとして使用できます。Altを押したままFはEmacs実用型の単語移動です。</p>
+<h2 id="windows">Windows標準風プロファイル</h2>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>キー</th>
+<th>機能</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Ctrl+N</code></td>
+<td>新規文書</td>
+</tr>
+<tr>
+<td><code>Ctrl+O</code></td>
+<td>ファイルを開く</td>
+</tr>
+<tr>
+<td><code>Ctrl+S</code></td>
+<td>保存</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+S</code></td>
+<td>名前を付けて保存</td>
+</tr>
+<tr>
+<td><code>Ctrl+F</code></td>
+<td>順方向検索</td>
+</tr>
+<tr>
+<td><code>Ctrl+H</code></td>
+<td>検索・置換</td>
+</tr>
+<tr>
+<td><code>Ctrl+Z</code></td>
+<td>元に戻す</td>
+</tr>
+<tr>
+<td><code>Ctrl+Y</code></td>
+<td>やり直す</td>
+</tr>
+<tr>
+<td><code>Ctrl+W</code></td>
+<td>タブを閉じる</td>
+</tr>
+<tr>
+<td><code>Ctrl+T</code></td>
+<td>隣り合う文字を入れ替え</td>
+</tr>
+<tr>
+<td><code>Ctrl+Tab</code></td>
+<td>次のタブ</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+Tab</code></td>
+<td>前のタブ</td>
+</tr>
+</tbody></table></div>
+<p><a href="guide.html">操作ガイドへ戻る</a></p></main>
+<footer><div class="wrap"><span>Koto Markdown · Hterai</span><div class="links"><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用条件</a><a href="support.html">お問い合わせ</a><a href="https://github.com/Hterai26/koto-markdown">GitHub</a></div></div></footer></body></html>

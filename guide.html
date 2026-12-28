@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="使い方 — Koto Markdown"><title>使い方 | Koto Markdown</title><link rel="icon" type="image/png" href="assets/koto.png"><link rel="stylesheet" href="assets/site.css"><meta name="referrer" content="no-referrer"></head>
+<body><a class="skip" href="#main">本文へ移動</a><header><nav class="wrap" aria-label="メインメニュー"><a class="brand" href="index.html"><img src="assets/koto.png" width="34" height="34" alt="">Koto Markdown</a><div class="navlinks"><a href="index.html">ホーム</a><a href="guide.html" aria-current="page">使い方</a><a href="shortcuts.html">キー一覧</a><a href="changelog.html">更新履歴</a><a href="support.html">サポート</a></div></nav></header>
+<main id="main" class="wrap doc"><h1>使い方・Markdown記法</h1><p class="sub">Windows版 Ver.1.0.0 の操作ガイド</p><div class="toc"><a href="#section-1">Markdown記法</a><a href="#section-2">編集と表示</a><a href="#section-3">書式メニュー</a><a href="#section-4">印刷・出力</a><a href="shortcuts.html">ショートカット集</a></div><p>Koto Markdown Ver.1.0.0 は、原文とプレビューを行き来しながら Markdown で文章を書くための軽量なエディタです。Windowsデスクトップ版はブラウザから独立して起動し、オフラインで文章を編集できます。以下の記法を原文欄とプレビュー欄で見比べてください。左側の三角マークで章・節を折りたたむと、プレビューも連動します。</p>
+<h2 id="section-1">1. Markdown 記法ガイド</h2>
+<h3>1.1 見出し</h3>
+<p>行頭に <code>#</code> と空白を置きます。数で階層を指定します。</p>
+<pre><code class="language-markdown"># 見出し1
+## 見出し2
+### 見出し3
+#### 見出し4
+##### 見出し5
+###### 見出し6
+</code></pre>
+<p>見出しをクリックして原文へ移動できます。見出しの三角マークで、次の同階層または上位見出しまでを折りたたみます。下のような下線形式の見出しにも対応します。</p>
+<pre><code class="language-markdown">見出し1
+=======
+見出し2
+-------
+</code></pre>
+<h3>1.2 段落と改行</h3>
+<p>空行で段落を区切ります。通常の1回の改行は同じ段落の中で扱われます。行末に半角スペースを2つ置くか、行末をバックスラッシュで終えると強制改行になります。</p>
+<p>この行は強制改行の例です。<br>次の行に表示されます。</p>
+<h3>1.3 文字装飾</h3>
+<p><strong>太字</strong>、<em>斜体</em>、<del>取り消し線</del>、<code>インラインコード</code>、<strong>太字の中の <em>斜体</em></strong>。</p>
+<pre><code class="language-markdown">**太字**  *斜体*  ~~取り消し線~~  `コード`
+</code></pre>
+<h3>1.4 リストとタスクリスト</h3>
+<ul>
+<li>箇条書き<ul>
+<li>入れ子にするには字下げします。</li>
+</ul>
+</li>
+<li>別の項目</li>
+</ul>
+<ol>
+<li>番号付きリスト</li>
+<li>次の項目<ol>
+<li>入れ子の番号付きリスト</li>
+</ol>
+</li>
+</ol>
+<ul>
+<li><input checked="" disabled="" type="checkbox"> 完了した項目</li>
+<li><input disabled="" type="checkbox"> 未完了の項目</li>
+</ul>
+<pre><code class="language-markdown">- 箇条書き
+  - 入れ子
+1. 番号付き
+- [x] 完了
+- [ ] 未完了
+</code></pre>
+<h3>1.5 引用</h3>
+<blockquote>
+<p>引用文は行頭に <code>&gt;</code> を使います。</p>
+<blockquote>
+<p>二段階の引用もできます。</p>
+</blockquote>
+</blockquote>
+<pre><code class="language-markdown">&gt; 引用
+&gt; &gt; 入れ子の引用
+</code></pre>
+<h3>1.6 リンクと画像</h3>
+<p><a href="https://commonmark.org/help/">Markdownの説明</a> は表示文字付きリンクです。リンクを Ctrl+クリックすると確認後にブラウザで開きます。</p>
+<pre><code class="language-markdown">[表示文字](https://example.com)
+![代替テキスト](images/sample.png)
+</code></pre>
+<p>リンクを繰り返し使うときは、参照形式も利用できます。URLを直接記載する自動リンクにも対応します。</p>
+<pre><code class="language-markdown">[説明][guide]
+
+[guide]: https://example.com
+&lt;https://example.com&gt;
+</code></pre>
+<p>画像はフォルダを開いている場合、同じフォルダツリー内の相対パスから読み込みます。外部画像はプライバシー保護のため自動取得しません。安全な形式のBase64画像にも対応します。</p>
+<h3>1.7 コードブロック</h3>
+<p>バッククォート3つ（またはチルダ3つ）で囲むと複数行のコードを表示します。言語名は任意です。</p>
+<pre><code class="language-javascript">const message = &quot;こんにちは&quot;;
+console.log(message);
+</code></pre>
+<p>4つの半角スペースで行を字下げするインデントコードにも対応します。コード内の Markdown 記号は文字として表示されます。インラインコードはバッククォート1つで囲みます。</p>
+<h3>1.8 表</h3>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th align="left">項目</th>
+<th align="center">内容</th>
+<th align="right">数値</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">左寄せ</td>
+<td align="center">中央</td>
+<td align="right">10</td>
+</tr>
+<tr>
+<td align="left">左寄せ</td>
+<td align="center">中央</td>
+<td align="right">20</td>
+</tr>
+</tbody></table></div>
+<pre><code class="language-markdown">| 項目 | 内容 | 数値 |
+| :--- | :---: | ---: |
+| 左寄せ | 中央 | 10 |
+</code></pre>
+<p>右クリックの Markdown → T で列数・行数を選択し、表のひな形を挿入できます。</p>
+<h3>1.9 水平線</h3>
+<p>行頭からハイフン3つで区切ります。</p>
+<hr>
+<h3>1.10 エスケープ</h3>
+<p>*アスタリスク* や # をそのまま表示するときは、バックスラッシュでエスケープします。原文内の HTML タグは安全性のため実行せず文字として表示されます。</p>
+<h2 id="section-2">2. 編集と表示</h2>
+<ul>
+<li>Ctrl+Space（または Ctrl+Shift+Space）でマークを設定し、移動で選択します。Ctrl+G または Escape で完全に解除します。</li>
+<li>Ctrl+T で隣の文字を入れ替え、Ctrl+X → U でUndoします。Ctrl+U（日本語入力時はCtrl+う）でも同じ操作を行えます。</li>
+<li>Ctrl+O（Emacs実用型）はカーソル位置に改行を挿入し、カーソルを改行の手前に残します。行末で使うと空行を作れます。行途中ではその位置で行を分割します。1回のUndoで元に戻せます。Windows標準風のCtrl+Oはファイルを開く操作のままです。</li>
+<li>Ctrl+[ / Ctrl+] または Ctrl+X → [ / ] で文書の先頭／末尾へ移動します。日本語入力時の「 / 」や全角 ［ / ］ も同じ扱いです。2ストローク目でCtrlを押したままでも使用できます。ショートカット直後に同じキー由来の余分な入力が発生した場合は取り除きます。IME変換候補の編集中は変換を優先するので、確定またはキャンセルしてから操作してください。</li>
+<li>Ctrl+L で原文のカーソル行とプレビューの対応箇所を、それぞれの中央にスクロールします。自動追従がOFFでも、この操作だけは連動します。文書端ではスクロール可能な範囲までです。</li>
+<li>Ctrl+Tab / Ctrl+Shift+Tab で文書タブを切り替えます（ブラウザが先取りする場合は Ctrl+X → 矢印キー）。</li>
+<li>原文の左の三角、またはプレビューの見出しの三角で折りたたみを連動させます。保存・全選択・文字数・出力は文書全体が対象です。検索で省略部分を見つけたら展開します。省略部分にかかる編集は安全のため展開してから行います。IME開始時やUndo/Redoでは全文展開する場合があります。</li>
+<li>設定で改行、タブ、全角スペース、半角スペースの表示を個別に変更できます。初期状態では半角スペースのみ非表示です。</li>
+<li>ステータスバーに総文字数（原文の改行・空白・構文記号を含む）と本文文字数（見出し・装飾・リスト・表・リンクの表示文字、コード等。構文記号・参照パス・改行は除く）を表示します。書記素を単位に数えます。</li>
+<li>Ctrl+X → 2 / 3 で上下／左右分割、Ctrl+X → O でペインを切り替えます。</li>
+<li>設定でキーバインドを Emacs 実用型または Windows 標準風に切り替えられます。</li>
+<li>左のファイル欄のフォルダ名右側にある「＋」からフォルダを選択・変更できます。開いている文書は維持されます。</li>
+</ul>
+<h3>作業状態の復元（デスクトップ版）</h3>
+<ul>
+<li>終了時に文書・フォルダ、アクティブなタブ、カーソル・原文スクロール位置、表示設定がローカルに記録されます。次回起動時に保存済み文書はディスクから読み直します。</li>
+<li>未保存の原稿は、設定の「未保存原稿のローカル復元」がオンの場合、元のファイルを上書きしない「復元 - ファイル名」の未保存タブとして復元します。必要なら名前を付けて保存してください。</li>
+<li>設定の「前回の文書・フォルダを復元」をオフにすると、保存済みのファイルやフォルダの自動復元を停止できます。未保存原稿の復元は独立した設定です。</li>
+<li>Markdown／テキストファイルをウィンドウにドラッグ＆ドロップして開くこともできます。</li>
+<li>Alt → H → A でバージョン情報を確認できます。</li>
+<li>文書ごとにUndo履歴は最大150回です。再起動時にUndo/Redoの履歴は引き継がれません。</li>
+<li>未保存原稿のローカル復元をオンにすると、原稿のコピーがPC内に保存されます。機密文書を扱う場合は設定でオフにできます。</li>
+</ul>
+<h2 id="section-3">3. Markdown書式メニュー</h2>
+<p>原文上で右クリック、メニューキー（アプリケーションキー）または Shift+F10 で開きます。M（Markdown）に続くアクセスキーで書式を選択できます。</p>
+<div class="table-wrap" tabindex="0"><table>
+<thead>
+<tr>
+<th>アクセスキー</th>
+<th>書式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>H → 1～6</td>
+<td>見出し</td>
+</tr>
+<tr>
+<td>B / I / S</td>
+<td>太字／斜体／取り消し線</td>
+</tr>
+<tr>
+<td>Q</td>
+<td>引用</td>
+</tr>
+<tr>
+<td>L / N / K</td>
+<td>箇条書き／番号付き／タスクリスト</td>
+</tr>
+<tr>
+<td>T</td>
+<td>表（列数・行数の指定）</td>
+</tr>
+<tr>
+<td>C / D</td>
+<td>インラインコード／コードブロック</td>
+</tr>
+<tr>
+<td>A / P</td>
+<td>リンク／画像</td>
+</tr>
+<tr>
+<td>R</td>
+<td>水平線</td>
+</tr>
+</tbody></table></div>
+<p>メニュー内では矢印、Enter、Escapeも使用できます。入力中の文字はエディタのUndoで戻せます。</p>
+<p>原文・プレビューのどちらでも右クリック、メニューキー、Shift+F10から E（出力）を選ぶと、印刷・PDF・HTMLの共通ダイアログが開きます。元のI（印刷）・D（PDF保存）もダイアログを開く互換キーとして使えます。プレビュー側のメニューではMarkdown書式編集を行わず、コピーや折りたたみ操作を選べます。</p>
+<h2 id="section-4">4. 印刷・エクスポート</h2>
+<p>ファイルメニューまたは右クリックメニューの「出力（印刷・PDF・HTML）」を選び、用紙、向き、1/2段、余白、文字サイズ、配色、ページ番号を選択します。既定値は A4 横・2段・余白15 mm・11 pt です。設定画面の下部にある「印刷 (I)」「PDF保存 (D)」「HTML保存 (H)」で出力先を選びます。ダイアログ内ではI／D／Hを押して選択するか、TabキーとEnterでも操作できます。デスクトップ版ではPDF保存から直接保存先を選択できます。印刷はOSの印刷画面を使用します。印刷環境に依存する設定（ページ番号、用紙、ヘッダー・フッター等）はプレビューで確認してください。HTML保存ではMarkdownの構文を描画した本文を保存します。</p>
+<p>長い表やコード・画像は、ページ幅や段幅に収まるよう調整しますが、あらゆる改ページを最適化するものではありません。出力前に確認してください。</p>
+<div class="note"><a href="shortcuts.html">キーボードショートカット集へ</a></div></main>
+<footer><div class="wrap"><span>Koto Markdown · Hterai</span><div class="links"><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用条件</a><a href="support.html">お問い合わせ</a><a href="https://github.com/Hterai26/koto-markdown">GitHub</a></div></div></footer></body></html>
